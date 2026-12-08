@@ -33,3 +33,6 @@ Full project lifecycle: planned, built, tested and documented from start to fini
 CI/CD principles: iterative development supported by Git workflows, testing and clear documentation
 Dockerised deployment: containerised with Docker for portability and environment consistency
 DevOps focus: emphasis on deployment reliability and professional development practices
+New design for password manager revitalised 
+<img width="964" height="456" alt="image" src="https://github.com/user-attachments/assets/3cf315b3-7ee4-49ff-b21b-36077a7f9a34" />
+
