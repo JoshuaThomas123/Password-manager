@@ -9,7 +9,26 @@ namespace PasswordManager
         static void Main()
         {
             ApplicationConfiguration.Initialize();
-            Application.Run(new PasswordForm());
+
+            try
+            {
+                // NEW: ask for the master password before opening the app.
+                using (var login = new Requirement())
+                {
+                    if (login.ShowDialog() != DialogResult.OK)
+                        return;
+                }
+
+                Application.Run(new PasswordForm());
+            }
+            catch (TimeoutException)
+            {
+                MessageBox.Show(
+                    "Couldn't connect to MongoDB at localhost:27017.\n\nStart it with: docker compose up -d",
+                    "Password Manager",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
         }
     }
 }

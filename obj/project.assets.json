@@ -786,11 +786,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\jt110\\Downloads\\Password-manager-main\\Password-manager-main\\Password-manager\\MyApp.csproj",
+      "projectUniqueName": "C:\\Users\\jt110\\Downloads\\Password\\Password-manager\\MyApp.csproj",
       "projectName": "MyApp",
-      "projectPath": "C:\\Users\\jt110\\Downloads\\Password-manager-main\\Password-manager-main\\Password-manager\\MyApp.csproj",
+      "projectPath": "C:\\Users\\jt110\\Downloads\\Password\\Password-manager\\MyApp.csproj",
       "packagesPath": "C:\\Users\\jt110\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\jt110\\Downloads\\Password-manager-main\\Password-manager-main\\Password-manager\\obj\\",
+      "outputPath": "C:\\Users\\jt110\\Downloads\\Password\\Password-manager\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\jt110\\AppData\\Roaming\\NuGet\\NuGet.Config",
